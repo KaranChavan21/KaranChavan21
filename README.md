@@ -174,7 +174,7 @@ Computes net dealer gamma from option chain, identifies positive/negative gamma 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-KaranChavan21-1e1b4b?style=for-the-badge&logo=github&logoColor=818cf8)](https://github.com/KaranChavan21)
-[![Email](https://img.shields.io/badge/Email-karan80121@gmail.com-1e1b4b?style=for-the-badge&logo=gmail&logoColor=818cf8)](mailto:karan80121@gmail.com)
+[![Email](https://img.shields.io/badge/Email-karanchavan.uni@gmail.com-1e1b4b?style=for-the-badge&logo=gmail&logoColor=818cf8)](mailto:karanchavan.uni@gmail.com)
 
 <br/>
 
