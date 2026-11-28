@@ -97,8 +97,8 @@ Computes net dealer gamma from option chain, identifies positive/negative gamma 
 <!-- PROJECTS_LIST:START -->
 | Project | Description | Updated |
 |---|---|---|
+| [btc-vrp-deep-hedging](https://github.com/KaranChavan21/btc-vrp-deep-hedging) | Systematic short-volatility BTC/ETH options strategy (Deribit): leak audit, walk-forward ML gate, deep hedging vs Whalley-Wilmott band | 2026-11 |
 | [GEX_Dashboard](https://github.com/KaranChavan21/GEX_Dashboard) | Live dealer gamma exposure dashboard | 2026-10 |
-| [btc-vrp-deep-hedging](https://github.com/KaranChavan21/btc-vrp-deep-hedging) | Systematic short-volatility BTC/ETH options strategy with deep hedging  | 2026-05 |
 | [crypto-funding-rate-arbitrage](https://github.com/KaranChavan21/crypto-funding-rate-arbitrage) | Delta-neutral funding carry on 130 Binance perps: backtest + paper-trading post-mortem | 2026-05 |
 | [Quant-Agent](https://github.com/KaranChavan21/Quant-Agent) | AI-powered trading agent — autonomous research, signal, execute pipeline | 2026-04 |
 | [QuantPortfolio](https://github.com/KaranChavan21/QuantPortfolio) | Quant portfolio optimization, risk modeling, allocation framework | 2026-04 |
