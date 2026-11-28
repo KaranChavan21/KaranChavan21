@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=720&lines=Variance+Risk+Premium+%7C+Deep+Hedging+%7C+Buehler+2018;Black-Scholes+%7C+Carr-Wu+%7C+SVI+%7C+HAR-RV;Options+Pricing+%7C+Statistical+Arbitrage+%7C+Algo+Trading;Python+%7C+PyTorch+%7C+Polars+%7C+C%2B%2B;%F0%9F%9F%A2+Open+to+Quant+%26+ML+Roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=720&lines=Variance+Risk+Premium+%7C+Deep+Hedging+%7C+Buehler+2018;Black-Scholes+%7C+Carr-Wu+%7C+SVI+%7C+HAR-RV;Options+Pricing+%7C+Statistical+Arbitrage+%7C+Algo+Trading;Python+%7C+PyTorch+%7C+Polars+%7C+ClickHouse;%F0%9F%9F%A2+Open+to+Quant+%26+ML+Roles)](https://git.io/typing-svg)
 
 <br/>
 
@@ -24,11 +24,13 @@
 
 🛠 &nbsp; End-to-end builder — from raw exchange ticks to executable strategies. Self-built data pipelines, leak-audited backtests, walk-forward ML.
 
-💻 &nbsp; **Python · PyTorch · LightGBM · XGBoost · Polars · C++ · SQL**
+🗄 &nbsp; Data engineering: built an 8.9B-row ClickHouse market-data warehouse with verified loads and off-site backup, plus scheduled Linux services for live paper trading (code private).
+
+💻 &nbsp; **Python · SQL · Java · PyTorch · LightGBM · Polars · ClickHouse · FastAPI**
 
 🌱 &nbsp; Currently working on crypto options markets, funding-rate arbitrage, and dealer-gamma dashboards.
 
-🟢 &nbsp; **Open to:** Quant Research · ML Engineering · Systematic Trading roles
+🟢 &nbsp; **Open to:** Quant Research · Software / Data Engineering · Systematic Trading roles
 
 </td>
 <td valign="top" width="45%" align="center">
@@ -65,10 +67,10 @@ Walk-forward LightGBM gating + vol-target sizing + full-friction path simulation
 
 #### [💸 crypto-funding-rate-arbitrage](https://github.com/KaranChavan21/crypto-funding-rate-arbitrage)
 
-Cross-exchange perpetual funding-rate arbitrage research.
-Identifies persistent funding dislocations and builds delta-neutral capture strategies across major venues.
+Delta-neutral funding carry on 130 Binance perpetuals.
+Strong walk-forward backtest; paper trading showed fees and slippage outweigh funding at retail tiers, so it was not deployed. Post-mortem included.
 
-`Multi-exchange` `Delta-neutral` `Perp basis`
+`Delta-neutral` `Perp basis` `Post-mortem`
 
 </td>
 
@@ -97,8 +99,7 @@ Computes net dealer gamma from option chain, identifies positive/negative gamma 
 |---|---|---|
 | [GEX_Dashboard](https://github.com/KaranChavan21/GEX_Dashboard) | Live dealer gamma exposure dashboard | 2026-10 |
 | [btc-vrp-deep-hedging](https://github.com/KaranChavan21/btc-vrp-deep-hedging) | Systematic short-volatility BTC/ETH options strategy with deep hedging  | 2026-05 |
-| [crypto-funding-rate-arbitrage](https://github.com/KaranChavan21/crypto-funding-rate-arbitrage) | Cross-exchange perpetual funding-rate arbitrage research | 2026-05 |
-| [C-sharp-Ninjatrader-L1-L2-Logger](https://github.com/KaranChavan21/C-sharp-Ninjatrader-L1-L2-Logger) | NinjaTrader L1/L2 order book + trade tick logger (C#) | 2026-04 |
+| [crypto-funding-rate-arbitrage](https://github.com/KaranChavan21/crypto-funding-rate-arbitrage) | Delta-neutral funding carry on 130 Binance perps: backtest + paper-trading post-mortem | 2026-05 |
 | [Quant-Agent](https://github.com/KaranChavan21/Quant-Agent) | AI-powered trading agent — autonomous research, signal, execute pipeline | 2026-04 |
 | [QuantPortfolio](https://github.com/KaranChavan21/QuantPortfolio) | Quant portfolio optimization, risk modeling, allocation framework | 2026-04 |
 | [StatisticalArbitrage](https://github.com/KaranChavan21/StatisticalArbitrage) | Pair-trading strategy via cointegration & Z-score signals | 2025-12 |
@@ -113,9 +114,9 @@ Computes net dealer gamma from option chain, identifies positive/negative gamma 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=818cf8)
-![C++](https://img.shields.io/badge/C++-1e1b4b?style=for-the-badge&logo=cplusplus&logoColor=818cf8)
 ![C#](https://img.shields.io/badge/C%23-1e1b4b?style=for-the-badge&logo=csharp&logoColor=818cf8)
 ![SQL](https://img.shields.io/badge/SQL-1e1b4b?style=for-the-badge&logo=postgresql&logoColor=818cf8)
+![Java](https://img.shields.io/badge/Java-1e1b4b?style=for-the-badge&logo=openjdk&logoColor=818cf8)
 
 **Quant & Finance**
 
@@ -140,6 +141,9 @@ Computes net dealer gamma from option chain, identifies positive/negative gamma 
 
 **Tools**
 
+![ClickHouse](https://img.shields.io/badge/ClickHouse-1e1b4b?style=for-the-badge&logo=clickhouse&logoColor=818cf8)
+![FastAPI](https://img.shields.io/badge/FastAPI-1e1b4b?style=for-the-badge&logo=fastapi&logoColor=818cf8)
+![Linux](https://img.shields.io/badge/Linux-1e1b4b?style=for-the-badge&logo=linux&logoColor=818cf8)
 ![Git](https://img.shields.io/badge/Git-1e1b4b?style=for-the-badge&logo=git&logoColor=818cf8)
 ![GitHub](https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=818cf8)
 ![VS Code](https://img.shields.io/badge/VS_Code-1e1b4b?style=for-the-badge&logo=visualstudiocode&logoColor=818cf8)

@@ -56,7 +56,7 @@ jobs:
           # Add new entries here if you want a custom blurb without editing the repo.
           MANUAL_DESC = {
               "btc-vrp-deep-hedging": "Systematic short-volatility BTC + ETH options strategy with leak-free walk-forward LightGBM gating",
-              "crypto-funding-rate-arbitrage": "Cross-exchange perpetual funding-rate arbitrage research",
+              "crypto-funding-rate-arbitrage": "Delta-neutral funding carry on 130 Binance perps: backtest + paper-trading post-mortem",
               "GEX_Dashboard": "Live dealer gamma exposure dashboard",
               "C-sharp-Ninjatrader-L1-L2-Logger": "NinjaTrader L1/L2 order book + trade tick logger (C#)",
               "Quant-Agent": "AI-powered trading agent — autonomous research, signal, execute pipeline",
